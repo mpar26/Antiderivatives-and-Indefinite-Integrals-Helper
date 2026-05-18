@@ -1,1 +1,0 @@
-AP Calculus Helper
